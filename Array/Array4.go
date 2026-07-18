@@ -1,3 +1,5 @@
+// Problem: Create an array that holds 4 floating-point numbers (float64). Calculate the total 
+// sum of these numbers first, and then calculate and print their average value.
 package main 
 import "fmt"
 

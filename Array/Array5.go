@@ -1,3 +1,6 @@
+// Problem: Write a program that takes an array of 5 strings (like product names) and checks 
+// if a specific target string appears more than once (is a duplicate) inside that list.
+
 package main
 import "fmt"
 
